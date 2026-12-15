@@ -1,3 +1,8 @@
+# This project has been migrated here: https://codeberg.org/fraxiinus/ReplayBook
+## Any future development will occur there and this repository will be archived.
+
+
+
 # ReplayBook
 
 ![Build](https://img.shields.io/github/actions/workflow/status/fraxiinus/ReplayBook/main-branch-trigger.yml?style=flat-square)
